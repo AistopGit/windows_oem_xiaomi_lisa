@@ -32,7 +32,7 @@
             <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Extensions\Display" Name="qcdxext_idp7280.inf" ID="qcdxext_idp7280"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Extensions\HexagonLoader" Name="qcpilEXT7280.inf" ID="qcpilEXT7280"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Extensions\SAR" Name="qsarconfig7280.inf" ID="qsarconfig7280"/>
-            <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Extensions\Sensors" Name="qcSensorsConfigCrd7280.inf" ID="qcSensorsConfigCrd7280"/>
+            <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Extensions\Sensors" Name="qcSensorsConfig7280.inf" ID="qcSensorsConfig7280"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Extensions\Subsystems" Name="mcfg_subsys_ext7280.inf" ID="mcfg_subsys_ext7280"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Extensions\Subsystems" Name="qcsubsys_ext_adsp7280.inf" ID="qcsubsys_ext_adsp7280"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Extensions\Subsystems" Name="qcsubsys_ext_cdsp7280.inf" ID="qcsubsys_ext_cdsp7280"/>

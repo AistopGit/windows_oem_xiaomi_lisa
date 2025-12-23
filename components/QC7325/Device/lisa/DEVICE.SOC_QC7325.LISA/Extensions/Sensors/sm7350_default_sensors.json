@@ -1,7 +1,7 @@
 {
     "config":{
-        "hw_platform": ["IDP", "CRD"],
-        "soc_id": ["488","475"]
+        "hw_platform": ["MTP","QRD","LISA", "Surf", "RCM", "RENOIR"],
+        "soc_id": ["475"]
     },
 
     "default_sensors": {
@@ -48,11 +48,6 @@
                 "owner": "suid",
                 "id": { "type": "int", "ver": "0", "data": "19" },
                 "val": { "type": "int", "ver": "0", "data": "0" }
-            },
-            ".attr_1": {
-                "owner": "suid",
-                "id": { "type": "int", "ver": "0", "data": "0" },
-                "val": { "type": "str", "ver": "0", "data": "lsm6dst" }
             }
         },
 

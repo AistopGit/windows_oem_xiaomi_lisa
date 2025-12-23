@@ -1,7 +1,7 @@
 {
   "config": {
-    "hw_platform": [ "MTP", "QRD"],
-    "soc_id": []
+    "hw_platform": [ "MTP","QRD","LISA", "Dragon", "Surf", "HDK", "RENOIR"],
+    "soc_id": ["339", "340", "356", "361", "475"]
   },
   "sns_tilt": {
     "owner": "sns_tilt",

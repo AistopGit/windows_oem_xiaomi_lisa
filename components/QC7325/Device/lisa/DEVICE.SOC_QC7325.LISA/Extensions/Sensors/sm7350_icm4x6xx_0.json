@@ -1,38 +1,35 @@
 {
   "config":{
-    "hw_platform": ["CRD"],
-    "soc_id": ["488","475"]
+    "hw_platform": ["MTP","QRD","LISA", "Surf", "RCM","IDP"],
+    "soc_id": ["415", "439", "475"]
   },
-  "lsm6dst_1_platform":{
-    "owner": "lsm6dst",
+  "icm4x6xx_0_platform":{
+    "owner": "icm4x6xx",
     ".config":{
-      "owner": "lsm6dst",
+      "owner": "icm4x6xx",
       "bus_type":{ "type": "int", "ver": "0",
-        "data": "3"
-      },
-      "bus_instance":{ "type": "int", "ver": "0",
         "data": "1"
       },
-      "slave_config":{ "type": "int", "ver": "0",
-        "data": "106"
+      "bus_instance":{ "type": "int", "ver": "0",
+        "data": "3"
       },
-      "i3c_address":{ "type": "int", "ver": "0",
-        "data": "10"
+      "slave_config":{ "type": "int", "ver": "0",
+        "data": "0"
       },
       "min_bus_speed_khz":{ "type": "int", "ver": "0",
-        "data": "400"
+        "data": "0"
       },
       "max_bus_speed_khz":{ "type": "int", "ver": "0",
-        "data": "12500"
+        "data": "9600"
       },
       "reg_addr_type":{ "type": "int", "ver": "0",
         "data": "0"
       },
-      "dri_irq_num":{ "type": "int", "ver": "0",
+      "dri_irq_num":{ "type": "int", "ver": "2",
         "data": "103"
       },
       "irq_pull_type":{ "type": "int", "ver": "0",
-        "data": "2"
+        "data": "0"
       },
       "irq_is_chip_pin":{ "type": "int", "ver": "0",
         "data": "1"
@@ -40,7 +37,7 @@
       "irq_drive_strength":{ "type": "int", "ver": "0",
         "data": "0"
       },
-      "irq_trigger_type":{ "type": "int", "ver": "0",
+      "irq_trigger_type":{ "type": "int", "ver": "1",
         "data": "3"
       },
       "num_rail":{ "type": "int", "ver": "0",
@@ -53,33 +50,27 @@
         "data": "/pmic/client/sensor_vddio"
       },
       "rigid_body_type":{ "type": "int", "ver": "0",
-        "data": "1"
-      },
-      "min_odr":{ "type": "int", "ver": "0",
-        "data": "10"
-      },
-      "max_odr":{ "type": "int", "ver": "0",
-        "data": "500"
+      "data": "0"
       }
     },
     ".orient":{
-      "owner": "lsm6dst",
+      "owner": "icm4x6xx",
       "x":{ "type": "str", "ver": "0",
-        "data": "-y"
-      },
-      "y":{ "type": "str", "ver": "0",
         "data": "-x"
       },
+      "y":{ "type": "str", "ver": "0",
+        "data": "-y"
+      },
       "z":{ "type": "str", "ver": "0",
-        "data": "-z"
+        "data": "+z"
       }
     },
     ".gyro":{
-      "owner": "lsm6dst",
+      "owner": "icm4x6xx",
       ".fac_cal":{
-        "owner": "lsm6dst",
+        "owner": "icm4x6xx",
         ".corr_mat":{
-          "owner": "lsm6dst",
+          "owner": "icm4x6xx",
           "0_0":{ "type": "flt", "ver": "0",
             "data": "1.0"
           },
@@ -109,7 +100,7 @@
           }
         },
         ".bias":{
-          "owner": "lsm6dst",
+          "owner": "icm4x6xx",
           "x":{ "type": "flt", "ver": "0",
             "data": "0.0"
           },
@@ -123,11 +114,11 @@
       }
     },
     ".accel":{
-      "owner": "lsm6dst",
+      "owner": "icm4x6xx",
       ".fac_cal":{
-        "owner": "lsm6dst",
+        "owner": "icm4x6xx",
         ".corr_mat":{
-          "owner": "lsm6dst",
+          "owner": "icm4x6xx",
           "0_0":{ "type": "flt", "ver": "0",
             "data": "1.0"
           },
@@ -157,7 +148,7 @@
           }
         },
         ".bias":{
-          "owner": "lsm6dst",
+          "owner": "icm4x6xx",
           "x":{ "type": "flt", "ver": "0",
             "data": "0.0"
           },
@@ -171,18 +162,18 @@
       }
     },
     ".temp":{
-      "owner": "lsm6dst",
+      "owner": "icm4x6xx",
       ".fac_cal":
       {
-        "owner": "lsm6dst",
+        "owner": "icm4x6xx",
         ".scale":{
-          "owner": "lsm6dst",
+          "owner": "icm4x6xx",
           "x":{ "type": "flt", "ver": "0",
             "data": "1.0"
           }
         },
         ".bias":{
-          "owner": "lsm6dst",
+          "owner": "icm4x6xx",
           "x":{ "type": "flt", "ver": "0",
             "data": "0.0"
           }
@@ -190,10 +181,10 @@
       }
     },
     ".md":{
-      "owner": "lsm6dst",
+      "owner": "icm4x6xx",
       ".config":{
-        "owner": "lsm6dst",
-        "thresh":{ "type": "flt", "ver": "0",
+        "owner": "icm4x6xx",
+        "thresh":{ "type": "flt", "ver": "1",
             "data": "0.6132"
         },
         "disable":{ "type": "int", "ver": "0",
@@ -205,15 +196,15 @@
       }
     },
     ".placement":{
-      "owner": "lsm6dst",
+      "owner": "icm4x6xx",
       "0":{ "type": "flt", "ver": "0",
-        "data": "0.1"
+        "data": "0.0"
       },
       "1":{ "type": "flt", "ver": "0",
-        "data": "0.1"
+        "data": "0.0"
       },
       "2":{ "type": "flt", "ver": "0",
-        "data": "0.1"
+        "data": "0.0"
       },
       "3":{ "type": "flt", "ver": "0",
         "data": "0.0"
