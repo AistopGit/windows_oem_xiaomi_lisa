@@ -8,6 +8,7 @@
             <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Extensions\TrEE" Name="QcTreeExtQcom7280.inf" ID="QcTreeExtQcom7280"/>
 			<DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Extensions\TrEE" Name="QcTreeExtOem7280.inf" ID="QcTreeExtOem7280"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA_MINIMAL\UART" Name="qcuart7280.inf" ID="qcuart7280"/>
+            <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Drivers\Audio\Amplifier" Name="TFA987x_amp.inf" ID="TFA987x_amp.inf"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Drivers\Audio\AudMiniport" Name="qcaudminiport_Base7280.inf" ID="qcaudminiport_Base7280"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Drivers\Audio\ListenSoundModel" Name="QCListenSM_swc7280.inf" ID="QCListenSM_swc7280"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Drivers\Audio\ListenSoundModel" Name="QCListenSM7280.inf" ID="QCListenSM7280"/>
@@ -24,9 +25,9 @@
 			<DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Drivers\Touch" Name="vhidmini.inf" ID="vhidmini"/>
 			<DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Drivers\VibrationMotor" Name="AW8624Haptics.inf" ID="AW8624Haptics"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Drivers\Wlan" Name="qcwlan7280.inf" ID="qcwlan7280"/>
-            <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Extensions\Audio\ACDB" Name="qcacsp_crd7280.inf" ID="qcacsp_crd7280"/>
-            <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Extensions\Audio\AudMiniport" Name="qcaudminiportCRD_Extension7280.inf" ID="qcaudminiportCRD_Extension7280"/>
-            <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Extensions\Audio\Device" Name="qcaucd_ext_crd7280.inf" ID="qcaucd_ext_crd7280"/>
+            <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Extensions\Audio\ACDB" Name="qcacsp_idp7280.inf" ID="qcacsp_idp7280"/>
+            <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Extensions\Audio\AudMiniport" Name="qcaudminiportIDP_Extension7280.inf" ID="qcaudminiportIDP_Extension7280"/>
+            <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Extensions\Audio\Device" Name="qcauddev_ext7280.inf" ID="qcauddev_ext7280"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Extensions\Audio\ListenSoundModel" Name="QCListenSM_swc_ext7280.inf" ID="QCListenSM_swc_ext7280"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Extensions\Bluetooth" Name="qcbtfmuart_ext7280.inf" ID="qcbtfmuart_ext7280"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Extensions\Display" Name="qcdxext_idp7280.inf" ID="qcdxext_idp7280"/>
@@ -69,7 +70,7 @@
             <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Platform\PLATFORM.SOC_QC7325.BASE_MINIMAL\SOC\Transports" Name="QcTftpKmdf.inf" ID="QcTftpKmdf"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Platform\PLATFORM.SOC_QC7325.BASE_MINIMAL\SOC\VoltageCurrentMonitoring" Name="qcadc7280.inf" ID="qcadc7280"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Platform\PLATFORM.SOC_QC7325.BASE\Drivers\Audio\ADCM" Name="qcadcm7280.inf" ID="qcadcm7280"/>
-            <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Platform\PLATFORM.SOC_QC7325.BASE\Drivers\Audio\Device" Name="qcaucd7280.inf" ID="qcaucd7280"/>
+            <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Platform\PLATFORM.SOC_QC7325.BASE\Drivers\Audio\Device" Name="qcauddev7280.inf" ID="qcauddev7280"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Platform\PLATFORM.SOC_QC7325.BASE\Drivers\Audio\RPC" Name="qcadsprpc7280.inf" ID="qcadsprpc7280"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Platform\PLATFORM.SOC_QC7325.BASE\Drivers\Audio\RPC" Name="qcadsprpcd7280.inf" ID="qcadsprpcd7280"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Platform\PLATFORM.SOC_QC7325.BASE\Drivers\Audio\Slimbus" Name="qcslimbus7280.inf" ID="qcslimbus7280"/>
