@@ -41,7 +41,7 @@
             <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Extensions\Subsystems" Name="qcsubsys_ext_wpss7280.inf" ID="qcsubsys_ext_wpss7280"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Extensions\Wlan" Name="qcwlan_ext_wpss7280.inf" ID="qcwlan_ext_wpss7280"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Device\lisa\DEVICE.SOC_QC7325.LISA\Extensions\Wlan" Name="qcwlan_ext7280.inf" ID="qcwlan_ext7280"/>
-            <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Graphics\GRAPHICS.SOC_QC7325.LISA_DESKTOP" Name="qcdx6490.inf" ID="qcdx6490"/>
+            <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Graphics\GRAPHICS.SOC_QC7325.LISA_DESKTOP" Name="qcdx7280.inf" ID="qcdx7280"/>
             <!--DriverPackageFile Path="$(mspackageroot)\components\QC7325\Platform\PLATFORM.SOC_QC7325.BASE_MINIMAL\HALs" Name="HalExtQCWdogTimer7280.inf" ID="HalExtQCWdogTimer7280"/-->
             <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Platform\PLATFORM.SOC_QC7325.BASE_MINIMAL\SOC\ACPI" Name="qcabd.inf" ID="qcabd"/>
             <DriverPackageFile Path="$(mspackageroot)\components\QC7325\Platform\PLATFORM.SOC_QC7325.BASE_MINIMAL\SOC\AutoReg" Name="qcpsautoreg7280.inf" ID="qcpsautoreg7280"/>
